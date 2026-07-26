@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi 👋, I'm Vidya Bharti
 
-<!--
-**vidyabharti05/vidyabharti05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💫 About Me
+Aspiring Data Analyst passionate about transforming data into meaningful insights.
+ 
+- 🌱 Currently Learning: Machine Learning & Generative AI
+- 💻 Interested in Data Analytics and Data Science
+- 📊 Love working with data and dashboards
+- Tableau ,Machine Learning ,Generative AI
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- SQL
+- Python
+- Excel
+- Power BI
+- Statistics
+- Pandas
+- NumPy
+- Git & GitHub
+- Tableau
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Projects
+- SQL Projects
+- Power BI Dashboard
+- Python Data Analysis
+- Excel Dashboard
+- Machine Learning Projects
+
+## 📫 Connect with Me
+- GitHub: https://github.com/vidyabharti05
+
+⭐ Thanks for visiting my profile!
